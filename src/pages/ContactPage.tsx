@@ -96,7 +96,7 @@ export function ContactPage() {
                     </p>
                     {channel.id === 'phone' && (
                       <a
-                        href="https://wa.me/919116458453"
+                        href="https://wa.me/919082520952"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="inline-block pt-1 text-xs font-medium text-[var(--accent)] underline underline-offset-4 hover:text-[var(--accent-hover)]"
