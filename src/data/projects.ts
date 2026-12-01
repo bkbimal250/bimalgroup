@@ -213,94 +213,139 @@ export const projectsData: ProjectItem[] = [
     isPlaceholder: false,
   },
 
-  {
-    id: "proj-workspa",
-    slug: "workspa-spa-recruitment",
-    title: "WorkSpa – Spa Jobs & Recruitment",
-    category: "full-stack",
-    categoryLabel: "Full-Stack Applications",
-    year: "2026", // TODO: Confirm launch year
-    clientType: "Recruitment & Spa Industry",
-    shortSummary:
-      "A live recruitment platform connecting spa and wellness employers with job seekers through searchable job listings and application journeys.",
-    businessProblem:
-      "Spa businesses need to reach suitable candidates, while job seekers need role- and location-specific vacancies in one place.",
-    solution:
-      "Created a sector-focused jobs experience with role and location discovery, vacancy details and candidate-facing application pathways.",
-    role: "Web application development; confirm specific responsibilities",
-    stack: ["React", "Node.js", "MongoDB"], // Based on previously discussed SPA jobs project; verify this is the deployed WorkSpa stack
-    features: [
-      "Job listings and detail pages",
-      "Role and location-based job discovery",
-      "Spa therapist, receptionist and management job categories",
-      "Candidate application journeys",
-      "Employer-facing recruitment information",
-    ],
-    screenshots: [
-      {
-        src: "/images/projects/workspa-job-listings.png",
-        alt: "WorkSpa job listings and search interface",
-        caption: "Job Listings & Search",
-      },
-      {
-        src: "/images/projects/workspa-job-detail.png",
-        alt: "WorkSpa job detail and application interface",
-        caption: "Job Detail & Application",  
-      },
-      {
-        src: "/images/projects/workspa-employer-info.png",
-        alt: "WorkSpa employer recruitment information",
-        caption: "Employer Recruitment Information",
-      },
-      {
-        src: "/images/projects/workspa-application-journey.png",
-        alt: "WorkSpa candidate application journey interface",
-        caption: "Candidate Application Journey",
-      },
-      {
-        src: "/images/projects/workspa-location-search.png",
-        alt: "WorkSpa location-based job search interface",
-        caption: "Location-Based Job Search",
-      }
 
-    ],
-    liveUrl: "https://workspa.in/",
-    featured: true,
-    isPlaceholder: false,
-  },
-  {
-    id: "proj-disha-attendance",
-    slug: "disha-employee-attendance-crm",
-    title: "Disha Online Solution – Employee Attendance CRM",
-    category: "full-stack",
-    categoryLabel: "Full-Stack Applications",
-    year: "2026", // TODO: Confirm year
-    clientType: "Internal Company Operations",
-    shortSummary:
-      "An employee attendance management system designed for company attendance records, biometric punch integration and operational visibility.",
-    businessProblem:
-      "Organizations using attendance devices need a consistent way to associate device punches with employees and review attendance records.",
-    solution:
-      "Developed an attendance application with employee mapping, device data synchronization and attendance management workflows.",
-    role: "Backend, integration and deployment engineering; confirm final project scope",
-    stack: ["Python", "Django", "SQL Server", "WebSockets"], // Based on previously discussed attendance system; verify repository
-    features: [
-      "Employee attendance records",
-      "Biometric device punch synchronization",
-      "Employee and device identity mapping",
-      "Attendance history and reporting workflows",
-      "Real-time attendance updates where enabled",
-    ],
-    screenshots: [],
-    // Source repository is provided below in a comment because ProjectItem's
-    // original type does not advertise a sourceUrl or githubUrl field.
-    // GitHub: https://github.com/bkbimal250/hrpayroll#employee-attendance-system
-    isPrivate: true,
-    privateNote:
-      "Company attendance application; public source reference available, but production access is not listed.",
-    featured: true,
-    isPlaceholder: false,
-  },
+{
+  id: "proj-workspa",
+  slug: "workspa-spa-recruitment",
+  title: "WorkSpa – Spa Jobs & Recruitment Platform",
+  category: "full-stack",
+  categoryLabel: "Full-Stack Applications",
+  year: "2026",
+  clientType: "Recruitment & Wellness Industry",
+
+  shortSummary:
+    "A live recruitment platform dedicated to the spa and wellness industry, connecting employers with qualified candidates through location-based job discovery and streamlined application processes.",
+
+  businessProblem:
+    "Spa and wellness businesses often struggle to find suitable professionals, while job seekers face difficulties discovering relevant opportunities based on their skills, preferred roles, and locations.",
+
+  solution:
+    "Developed a specialized recruitment platform that enables spa businesses to showcase vacancies and helps candidates discover opportunities through role-based and location-based search, detailed job listings, and structured application workflows.",
+
+  role:
+    "Full-Stack Web Application Development",
+
+  stack: [
+    "React",
+    "Python",
+    "FastAPI",
+    "PostgreSQL",
+    "Tailwind CSS",
+    "Vite",
+    "REST API",
+    "Swagger UI"
+  ],
+
+  features: [
+    "Job listings with detailed vacancy information",
+    "Role-based and location-based job search",
+    "Dedicated spa industry job categories",
+    "Candidate job application workflows",
+    "Employer recruitment information and job discovery",
+    "Location-based vacancy discovery",
+    "Responsive user interface for desktop and mobile",
+  ],
+
+  screenshots: [
+    {
+      src: "/images/projects/workspa-job-listings.png",
+      alt: "WorkSpa recruitment platform displaying available spa job listings",
+      caption: "Job Listings & Discovery",
+    },
+    {
+      src: "/images/projects/workspa-job-detail.png",
+      alt: "Detailed job description with candidate application options",
+      caption: "Job Details & Applications",
+    },
+    {
+      src: "/images/projects/workspa-employer-info.png",
+      alt: "WorkSpa employer information and recruitment interface",
+      caption: "Employer Recruitment",
+    },
+    {
+      src: "/images/projects/workspa-application-journey.png",
+      alt: "Candidate job application workflow on WorkSpa",
+      caption: "Candidate Application Workflow",
+    },
+    {
+      src: "/images/projects/workspa-location-search.png",
+      alt: "Location-based job search interface for spa industry vacancies",
+      caption: "Location-Based Job Search",
+    },
+  ],
+
+  liveUrl: "https://workspa.in/",
+  featured: true,
+  isPlaceholder: false,
+},
+
+
+
+{
+  id: "proj-disha-attendance",
+  slug: "disha-employee-attendance-crm",
+  title: "Disha Online Solution – Employee Attendance CRM",
+  category: "full-stack",
+  categoryLabel: "Full-Stack Applications",
+  year: "2026", // TODO: Confirm exact year
+  clientType: "Internal Company Operations",
+  shortSummary:
+    "A comprehensive employee attendance and HR operations system supporting ZKTeco biometric-device integration, office-based records and real-time monitoring.",
+  businessProblem:
+    "Organizations needed reliable attendance records and a consistent workflow for mapping biometric-device punches to employees across offices.",
+  solution:
+    "Developed a Django and React attendance application with employee and device mapping, push/fetch synchronization, role-based access, reports and real-time updates.",
+  role: "Full-stack backend integration and production deployment engineering",
+  stack: [
+    "Python",
+    "Django",
+    "Django REST Framework",
+    "React",
+    "PostgreSQL",
+    "Redis",
+    "WebSockets",
+    "ZKTeco",
+  ],
+  features: [
+    "JWT authentication and role-based access",
+    "Employee and office management",
+    "ZKTeco biometric punch synchronization",
+    "Real-time attendance updates",
+    "Employee and device identity mapping",
+    "Attendance reports and analytics",
+    "Professional PDF document generation",
+  ],
+  screenshots: [
+    {
+      src: "/images/projects/disha-attendance-dashboard.png",
+      alt: "Disha Online Solution employee attendance dashboard",
+      caption: "Attendance Dashboard & Analytics",
+    },
+   {
+      src: "/images/projects/disha-attendance-reports.png",
+      alt: "Disha Online Solution attendance reports and analytics",
+      caption: "Attendance Reports & Analytics",
+   }
+  ],
+  // GitHub: https://github.com/bkbimal250/hrpayroll#employee-attendance-system
+  isPrivate: true,
+  privateNote:
+    "Production access is private; a public source repository is provided for technical reference.",
+  featured: true,
+  isPlaceholder: false,
+},
+
+
   {
     id: "proj-internal-chat",
     slug: "internal-business-chat-application",
