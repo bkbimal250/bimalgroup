@@ -3,39 +3,121 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary SEO -->
     <title>Bimal Global — Software Design, Engineering & Digital Products</title>
+
     <meta
       name="description"
       content="Bimal Global designs, builds, and maintains business and lead management websites, custom CRMs and dashboards, website SEO, WhatsApp AI automation, custom chatbots, mobile apps, and cloud infrastructure."
     />
+
+    <meta name="author" content="Bimal Global" />
+    <meta name="robots" content="index, follow" />
+
+    <link rel="canonical" href="https://bimalglobal.com/" />
+
+    <!-- Favicon & Brand Icons -->
+    <link rel="icon" type="image/png" href="/images/favicon.png" />
+    <link rel="shortcut icon" href="/images/favicon.png" />
+    <link rel="apple-touch-icon" href="/images/favicon.png" />
+
+    <!-- Browser Theme -->
+    <meta name="theme-color" content="#0B1120" />
+
+    <!-- Open Graph / Facebook / LinkedIn / WhatsApp -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Bimal Global" />
-    <meta property="og:title" content="Bimal Global — Software Design, Engineering & Digital Products" />
+    <meta
+      property="og:title"
+      content="Bimal Global — Software Design, Engineering & Digital Products"
+    />
     <meta
       property="og:description"
       content="From business websites to full-stack platforms and mobile apps, we turn ideas into reliable digital experiences."
     />
     <meta property="og:url" content="https://bimalglobal.com/" />
+    <meta
+      property="og:image"
+      content="https://bimalglobal.com/images/logo.png"
+    />
+    <meta property="og:image:alt" content="Bimal Global Logo" />
+    <meta property="og:locale" content="en_IN" />
+
+    <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Bimal Global — Software Design, Engineering & Digital Products" />
+    <meta
+      name="twitter:title"
+      content="Bimal Global — Software Design, Engineering & Digital Products"
+    />
     <meta
       name="twitter:description"
       content="From business websites to full-stack platforms and mobile apps, we turn ideas into reliable digital experiences."
     />
+    <meta
+      name="twitter:image"
+      content="https://bimalglobal.com/images/logo.png"
+    />
+    <meta name="twitter:image:alt" content="Bimal Global Logo" />
+
+    <!-- Website Favicon -->
+<link rel="icon" type="image/x-icon"
+      href="/images/favicon.ico" />
+
+<link rel="icon" type="image/png"
+      href="/images/favicon.png" />
+
+<!-- Apple Touch Icon -->
+<link rel="apple-touch-icon" sizes="180x180"
+      href="/images/apple-touch-icon.png" />
+
+<!-- Open Graph -->
+<meta property="og:image"
+      content="https://bimalglobal.com/images/og-image.png" />
+
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:alt" content="Bimal Global" />
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image" />
+
+<meta name="twitter:image"
+      content="https://bimalglobal.com/images/og-image.png" />
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
     <link
       href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
       rel="stylesheet"
     />
+
+    <!-- Theme Initialization -->
     <script>
       (function () {
         try {
-          var valid = ['midnight-tech', 'clean-corporate', 'emerald-studio', 'slate-violet', 'warm-editorial'];
+          var valid = [
+            'midnight-tech',
+            'clean-corporate',
+            'emerald-studio',
+            'slate-violet',
+            'warm-editorial'
+          ];
+
           var saved = localStorage.getItem('bimal-global-theme');
-          var theme = valid.indexOf(saved) !== -1 ? saved : 'midnight-tech';
+          var theme = valid.indexOf(saved) !== -1
+            ? saved
+            : 'midnight-tech';
+
           document.documentElement.setAttribute('data-theme', theme);
-          var isLight = theme === 'clean-corporate' || theme === 'warm-editorial';
+
+          var isLight =
+            theme === 'clean-corporate' ||
+            theme === 'warm-editorial';
+
           if (isLight) {
             document.documentElement.classList.remove('dark');
           } else {
@@ -45,6 +127,7 @@
       })();
     </script>
   </head>
+
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
