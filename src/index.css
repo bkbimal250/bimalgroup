@@ -101,6 +101,11 @@
   animation: theme-menu-out 100ms ease-in;
 }
 
+.theme-switcher-icon {
+  animation: theme-switcher-icon-blink 2s ease-in-out infinite;
+  transition: color 250ms ease;
+}
+
 @keyframes theme-menu-in {
   from {
     opacity: 0;
@@ -119,10 +124,26 @@
   }
 }
 
+@keyframes theme-switcher-icon-blink {
+  0%,
+  90%,
+  100% {
+    opacity: 1;
+  }
+  95% {
+    opacity: 0.3;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .theme-menu-content[data-state='open'],
   .theme-menu-content[data-state='closed'] {
     animation: none;
+  }
+
+  .theme-switcher-icon {
+    animation: none;
+    transition: none;
   }
 }
 

@@ -76,12 +76,12 @@ export function AboutPage() {
           </div>
         </div>
 
-        {/* Team & Resumes */}
+        {/* Team Profiles */}
         <section className="space-y-8 border-t border-[var(--border)] pt-14">
           <SectionHeading
-            eyebrow="Team & Resumes"
+            eyebrow="Our Team"
             title="Engineers & designers"
-            description="Profiles and downloadable PDF resumes are configured in src/data/team.ts and served directly from /resumes/."
+            description="Meet our team, explore their skills and experience, and view portfolio work."
           />
 
           <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">

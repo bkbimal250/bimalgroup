@@ -9,6 +9,7 @@ import path from 'node:path';
 import type { ReactNode } from 'react';
 import type { SEOHeadProps } from '../src/components/SEOHead';
 import { projectsData } from '../src/data/projects';
+import { teamData } from '../src/data/team';
 import { blogsData, blogCategories } from '../src/data/blogs/index.ts';
 import { seoConfig } from '../src/data/seo.ts';
 async function renderApp(app: ReactNode): Promise<string> {
@@ -134,9 +135,11 @@ async function main() {
       vite.ssrLoadModule('/src/components/SEOHead.tsx'),
     ]);
     for (const item of [...blogsData, ...blogCategories, ...projectsData]) validateSlug(item.slug);
+    for (const member of teamData) validateSlug(member.id);
     const paths = [
       ...Object.values(seoConfig.pages).filter((page) => !page.noIndex).map((page) => page.path),
       ...projectsData.map((project) => `/work/${project.slug}`),
+      ...teamData.map((member) => `/team/${encodeURIComponent(member.id)}`),
       '/blogs',
       ...blogCategories.map((category) => `/blogs/category/${category.slug}`),
       ...blogsData.map((blog) => `/blogs/${blog.slug}`),
@@ -178,6 +181,6 @@ async function main() {
 }
 
 main().catch((error: unknown) => {
-  console.error('Blog prerendering failed:', error);
+  console.error('Public route prerendering failed:', error);
   process.exitCode = 1;
 });

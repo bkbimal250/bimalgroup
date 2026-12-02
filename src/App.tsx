@@ -6,10 +6,13 @@ import { Header } from '@/src/components/Header';
 import { Footer } from '@/src/components/Footer';
 import { DeferredEnquiryPopup } from '@/src/components/DeferredEnquiryPopup';
 import { ThemeSwitcher } from '@/src/components/ThemeSwitcher';
+import { FloatingWhatsAppButton } from '@/src/components/FloatingWhatsAppButton';
 import { HomePage } from '@/src/pages/HomePage';
 const WorkPage = lazy(() => import('@/src/pages/WorkPage').then((module) => ({ default: module.WorkPage })));
 const CaseStudyPage = lazy(() => import('@/src/pages/CaseStudyPage').then((module) => ({ default: module.CaseStudyPage })));
 const AboutPage = lazy(() => import('@/src/pages/AboutPage').then((module) => ({ default: module.AboutPage })));
+const TeamPage = lazy(() => import('@/src/pages/TeamPage').then((module) => ({ default: module.TeamPage })));
+const TeamMemberPage = lazy(() => import('@/src/pages/TeamMemberPage').then((module) => ({ default: module.TeamMemberPage })));
 const ContactPage = lazy(() => import('@/src/pages/ContactPage').then((module) => ({ default: module.ContactPage })));
 const PrivacyPage = lazy(() => import('@/src/pages/PrivacyPage').then((module) => ({ default: module.PrivacyPage })));
 const TermsPage = lazy(() => import('@/src/pages/TermsPage').then((module) => ({ default: module.TermsPage })));
@@ -74,6 +77,8 @@ export function AppContent() {
             <Route path="/work" element={<WorkPage />} />
             <Route path="/work/:slug" element={<CaseStudyPage />} />
             <Route path="/about" element={<AboutPage />} />
+            <Route path="/team" element={<TeamPage />} />
+            <Route path="/team/:memberId" element={<TeamMemberPage />} />
             <Route path="/contact" element={<ContactPage />} />
             <Route path="/blogs" element={<BlogsPage />} />
             <Route
@@ -114,6 +119,7 @@ export function AppContent() {
           legalLinks={navigationConfig.legalLinks}
         />
       </div>
+      <FloatingWhatsAppButton />
       <ThemeSwitcher />
       <DeferredEnquiryPopup />
     </>

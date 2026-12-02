@@ -3,14 +3,13 @@ export interface TeamMember {
   name: string;
   role: string;
   location?: string;
-  photoPath: string;
+  photoPath?: string;
   photoAlt: string;
   skills: string[];
   biography: string;
   experience: string;
   githubUrl?: string;
   linkedinUrl?: string;
-  resumePath?: string;
-  resumeLabel?: string;
+  portfolioUrl?: string;
   isPlaceholder?: boolean;
 }

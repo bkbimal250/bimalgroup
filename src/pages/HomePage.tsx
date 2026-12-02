@@ -174,11 +174,11 @@ export function HomePage() {
             <SectionHeading
               eyebrow="People"
               title="Engineering and design specialists"
-              description="Meet the team behind our builds and download individual capability resumes."
+              description="Meet the specialists behind our builds and explore their portfolios."
             />
             <Button asChild variant="outline" className="self-start md:self-auto">
-              <Link to="/about">
-                <span>About the studio</span>
+              <Link to="/team">
+                <span>Meet the team</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
             </Button>

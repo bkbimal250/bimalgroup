@@ -25,7 +25,14 @@ export const seoConfig: SeoCollection = {
       path: '/about',
       title: 'About & Engineering Team — Bimal Global',
       description:
-        'Meet the engineers and designers behind Bimal Global, review technical capabilities, partnerships, and downloadable resumes.',
+        'Meet the engineers and designers behind Bimal Global, explore technical capabilities, partnerships, and portfolio work.',
+      ogType: 'website',
+    },
+    team: {
+      path: '/team',
+      title: 'Our Team — Bimal Global',
+      description:
+        'Meet the engineers and designers behind Bimal Global and explore their professional profiles.',
       ogType: 'website',
     },
     contact: {

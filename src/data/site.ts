@@ -204,7 +204,7 @@ export const siteConfig: SiteConfig = {
         id: 'intellectual-property',
         heading: '2. Intellectual Property',
         paragraphs: [
-          'Unless otherwise noted, website copy, visual design systems, and proprietary documentation published on this domain belong to Bimal Global. Any downloadable resumes or public technical samples remain the property of their respective authors.',
+          'Unless otherwise noted, website copy, visual design systems, and proprietary documentation published on this domain belong to Bimal Global. Portfolio materials and public technical samples remain the property of their respective authors.',
         ],
       },
       {
