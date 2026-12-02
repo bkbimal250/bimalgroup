@@ -1,0 +1,17 @@
+{
+  "checks": [
+    "Mobile menu opens, Escape closes and restores focus",
+    "All five themes persist across reloads",
+    "Empty search resets successfully",
+    "Pagination survives direct reload",
+    "Direct search query renders correctly with noindex",
+    "Table of contents and relevant service anchors work",
+    "Invalid contact form prevents submission",
+    "Contact submission succeeds with one mocked request; no live lead created",
+    "Missing cover fallback works",
+    "Invalid blog route has noindex and an accessible heading",
+    "Reduced motion disables partner marquee",
+    "Article body and cover remain visible without JavaScript"
+  ],
+  "errors": []
+}

@@ -100,7 +100,7 @@ export function HomePage() {
             <SectionHeading
               eyebrow="Selected Work"
               title="Architecture and interface case studies"
-              description="Data-driven project templates ready for verified client launches, live URLs, and NDA-aware private builds."
+              description="Explore selected projects, their technical approach, and the business workflows they support."
             />
             <Button asChild variant="outline" className="self-start md:self-auto">
               <Link to="/work">
@@ -148,24 +148,7 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* Partners (auto-hides when partnersData is empty) */}
-      {partnersData.length > 0 && (
-        <section className="border-t border-[var(--border)] bg-[var(--surface)]/30 py-16 sm:py-20">
-          <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-            <SectionHeading
-              eyebrow="Partnerships"
-              title="Partner relationships & ecosystem collaboration"
-              description="Verified delivery and infrastructure relationships configured from centralized partner data."
-            />
-
-            <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
-              {partnersData.map((partner) => (
-                <PartnerLogo key={partner.id} partner={partner} />
-              ))}
-            </div>
-          </div>
-        </section>
-      )}
+      <PartnerLogo partners={partnersData} />
 
       {/* Testimonials (auto-hides when testimonialsData is empty) */}
       {testimonialsData.length > 0 && (

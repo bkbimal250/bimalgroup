@@ -20,9 +20,11 @@ export function CaseStudyPage() {
           title={`Project Not Found — ${seoConfig.siteName}`}
           description="The requested project case study could not be found."
           path={`/work/${slug ?? ''}`}
+          noIndex
         />
         <div className="mx-auto max-w-4xl px-4 py-16 sm:px-6 lg:px-8">
           <EmptyState
+          headingAs="h1"
             title="Case study not found"
             description="This project slug does not match an active portfolio entry."
             action={

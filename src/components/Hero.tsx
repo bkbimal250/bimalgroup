@@ -2,7 +2,6 @@ import { Link } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { ArrowRight, Code2, Layers, ShieldCheck, Smartphone } from 'lucide-react';
 import { Button } from '@/src/components/ui/button';
-import { ThemeSwitcher } from '@/src/components/ThemeSwitcher';
 
 interface HeroProps {
   kicker: string;
@@ -28,7 +27,7 @@ export function Hero({
       <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
         <div className="grid grid-cols-1 items-stretch gap-12 lg:grid-cols-12 lg:gap-10">
           <motion.div
-            initial={{ opacity: 0, y: 12 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
             className="flex flex-col justify-center space-y-6 lg:col-span-7"
@@ -63,7 +62,7 @@ export function Hero({
           </motion.div>
 
           <motion.div
-            initial={{ opacity: 0, y: 14 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.4, delay: 0.08, ease: [0.16, 1, 0.3, 1] }}
             className="lg:col-span-5"
@@ -122,7 +121,7 @@ export function Hero({
                 </div>
               </div>
 
-              <div className="flex items-center justify-between border-t border-[var(--border)] pt-4 text-xs text-[var(--muted)]">
+              <div className="flex flex-wrap gap-3 items-center justify-between border-t border-[var(--border)] pt-4 text-xs text-[var(--muted)]">
                 <span className="inline-flex items-center gap-1.5">
                   <ShieldCheck className="h-4 w-4 text-[var(--accent)]" aria-hidden="true" />
                   <span>TypeScript & WCAG 2.2 AA Focus</span>
@@ -131,10 +130,6 @@ export function Hero({
               </div>
             </div>
           </motion.div>
-        </div>
-
-        <div className="mt-10 border-t border-[var(--border)] pt-6">
-          <ThemeSwitcher variant="compact" />
         </div>
       </div>
     </section>

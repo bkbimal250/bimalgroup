@@ -1,5 +1,6 @@
 import { Link, useLocation } from 'react-router-dom';
 import { Button } from '@/src/components/ui/button';
+import { BrandLogo } from '@/src/components/BrandLogo';
 import { MobileNav } from '@/src/components/MobileNav';
 import type { NavLinkItem } from '@/src/types';
 import { cn } from '@/src/lib/utils';
@@ -18,14 +19,15 @@ export function Header({ brandName, links, primaryCta }: HeaderProps) {
       <div className="mx-auto flex h-full max-w-6xl items-center justify-between gap-8 px-4 sm:px-6 lg:px-8">
         <Link
           to="/"
-          className="text-lg font-bold tracking-tight text-[var(--text)] whitespace-nowrap shrink-0"
+          className="shrink-0"
+          aria-label={brandName}
         >
-          {brandName}
+          <BrandLogo label={brandName} className="w-[150px]" />
         </Link>
 
         <nav
           aria-label="Primary navigation"
-          className="hidden md:flex items-center gap-7"
+          className="hidden lg:flex items-center gap-7"
         >
           {links.map((item) => {
             const isActive =
@@ -36,6 +38,7 @@ export function Header({ brandName, links, primaryCta }: HeaderProps) {
               <Link
                 key={item.href}
                 to={item.href}
+                aria-current={isActive ? 'page' : undefined}
                 className={cn(
                   'text-sm font-medium whitespace-nowrap shrink-0 transition-colors duration-150 underline-offset-8',
                   isActive
@@ -50,7 +53,7 @@ export function Header({ brandName, links, primaryCta }: HeaderProps) {
         </nav>
 
         <div className="flex items-center gap-3 shrink-0">
-          <Button asChild size="sm" className="hidden md:inline-flex">
+          <Button asChild size="sm" className="hidden lg:inline-flex">
             <Link to={primaryCta.href}>{primaryCta.label}</Link>
           </Button>
           <MobileNav

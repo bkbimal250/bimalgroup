@@ -8,7 +8,7 @@ interface ServiceCardProps {
 
 export function ServiceCard({ service }: ServiceCardProps) {
   return (
-    <article className="flex h-full flex-col justify-between rounded-xl border border-[var(--border)] bg-[var(--surface)] p-6 transition-colors duration-150 hover:border-[var(--accent)]/60">
+    <article id={service.slug} className="scroll-mt-24 flex h-full flex-col justify-between rounded-xl border border-[var(--border)] bg-[var(--surface)] p-6 transition-colors duration-150 hover:border-[var(--accent)]/60">
       <div className="space-y-4">
         <div className="flex items-baseline justify-between gap-4 border-b border-[var(--border)] pb-3">
           <span className="font-mono text-xs font-medium text-[var(--accent)] tabular-nums">

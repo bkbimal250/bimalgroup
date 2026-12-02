@@ -1,0 +1,312 @@
+{
+  "counts": {
+    "blogs": 30,
+    "categories": 5,
+    "projects": 10,
+    "routes": 52
+  },
+  "covers": [
+    {
+      "slug": "ai-automation-for-small-business",
+      "path": "/images/blogs/ai-automation/AI-Powered Modern Workspace-1.png",
+      "exists": true,
+      "bytes": 2036865,
+      "readingTime": 1,
+      "words": 105
+    },
+    {
+      "slug": "whatsapp-ai-automation-for-business",
+      "path": "/images/blogs/ai-automation/3D WhatsApp Chatbot Communication Hub-2.png",
+      "exists": true,
+      "bytes": 1710671,
+      "readingTime": 1,
+      "words": 114
+    },
+    {
+      "slug": "ai-chatbots-for-lead-generation",
+      "path": "/images/blogs/ai-automation/Friendly AI Chatbot Greeting-3.png",
+      "exists": true,
+      "bytes": 1782979,
+      "readingTime": 1,
+      "words": 98
+    },
+    {
+      "slug": "automate-repetitive-business-tasks",
+      "path": "/images/blogs/ai-automation/Neon Workflow Automation Workspace-4.png",
+      "exists": true,
+      "bytes": 1674456,
+      "readingTime": 1,
+      "words": 98
+    },
+    {
+      "slug": "ai-powered-crm-vs-traditional-crm",
+      "path": "/images/blogs/ai-automation/AI-Powered CRM Dashboard-5.png",
+      "exists": true,
+      "bytes": 1764479,
+      "readingTime": 1,
+      "words": 80
+    },
+    {
+      "slug": "reduce-business-costs-with-ai",
+      "path": "/images/blogs/ai-automation/AI-Powered Business Analytics Dashboard-6.png",
+      "exists": true,
+      "bytes": 1791216,
+      "readingTime": 1,
+      "words": 93
+    },
+    {
+      "slug": "why-small-business-needs-a-website",
+      "path": "/images/blogs/website-development/Responsive Business Website Workspace-1.png",
+      "exists": true,
+      "bytes": 1708567,
+      "readingTime": 1,
+      "words": 92
+    },
+    {
+      "slug": "website-development-cost-in-india",
+      "path": "/images/blogs/website-development/Website Budget Planning Workspace-2.png",
+      "exists": true,
+      "bytes": 1892671,
+      "readingTime": 1,
+      "words": 88
+    },
+    {
+      "slug": "custom-website-vs-wordpress",
+      "path": "/images/blogs/website-development/Custom Code vs WordPress Comparison-3.png",
+      "exists": true,
+      "bytes": 1656132,
+      "readingTime": 1,
+      "words": 96
+    },
+    {
+      "slug": "website-design-builds-customer-trust",
+      "path": "/images/blogs/website-development/Secure Digital Trust Dashboard-4.png",
+      "exists": true,
+      "bytes": 1787149,
+      "readingTime": 1,
+      "words": 77
+    },
+    {
+      "slug": "mobile-friendly-website-importance",
+      "path": "/images/blogs/website-development/Responsive Web Design Showcase-5.png",
+      "exists": true,
+      "bytes": 1573549,
+      "readingTime": 1,
+      "words": 70
+    },
+    {
+      "slug": "website-design-mistakes",
+      "path": "/images/blogs/website-development/From Cluttered to Clean Web Design-6.png",
+      "exists": true,
+      "bytes": 1621365,
+      "readingTime": 1,
+      "words": 82
+    },
+    {
+      "slug": "why-business-needs-mobile-app",
+      "path": "/images/blogs/mobile-development/Futuristic Connected App Experience-3.png",
+      "exists": true,
+      "bytes": 1723649,
+      "readingTime": 1,
+      "words": 70
+    },
+    {
+      "slug": "android-vs-ios-app-development",
+      "path": "/images/blogs/mobile-development/Native vs Cross-Platform Showdown-2.png",
+      "exists": true,
+      "bytes": 1764653,
+      "readingTime": 1,
+      "words": 59
+    },
+    {
+      "slug": "mobile-app-development-cost-in-india",
+      "path": "/images/blogs/mobile-development/Futuristic App Finance Workspace-1.png",
+      "exists": true,
+      "bytes": 1824264,
+      "readingTime": 1,
+      "words": 80
+    },
+    {
+      "slug": "native-vs-cross-platform-app-development",
+      "path": "/images/blogs/mobile-development/Native vs Cross-Platform Showdown-2.png",
+      "exists": true,
+      "bytes": 1764653,
+      "readingTime": 1,
+      "words": 65
+    },
+    {
+      "slug": "mobile-app-customer-engagement",
+      "path": "/images/blogs/mobile-development/Futuristic Connected App Experience-3.png",
+      "exists": true,
+      "bytes": 1723649,
+      "readingTime": 1,
+      "words": 50
+    },
+    {
+      "slug": "mobile-app-development-guide",
+      "path": "/images/blogs/mobile-development/Neon App Development Workflow-4.png",
+      "exists": true,
+      "bytes": 1668504,
+      "readingTime": 1,
+      "words": 71
+    },
+    {
+      "slug": "what-is-a-domain-name",
+      "path": "/images/blogs/domain-hosting/Secure Web Domain Connection-1.png",
+      "exists": true,
+      "bytes": 1787504,
+      "readingTime": 1,
+      "words": 80
+    },
+    {
+      "slug": "choose-business-domain-name",
+      "path": "/images/blogs/domain-hosting/Modern Domain Search Workspace-2.png",
+      "exists": true,
+      "bytes": 1808510,
+      "readingTime": 1,
+      "words": 80
+    },
+    {
+      "slug": "shared-hosting-vs-vps-vs-cloud",
+      "path": "/images/blogs/domain-hosting/Shared, VPS, and Cloud Hosting Comparison-3.png",
+      "exists": true,
+      "bytes": 1690061,
+      "readingTime": 1,
+      "words": 90
+    },
+    {
+      "slug": "ssl-certificates-for-business-websites",
+      "path": "/images/blogs/domain-hosting/Secure Digital Workspace with 3D Lock-4.png",
+      "exists": true,
+      "bytes": 1811554,
+      "readingTime": 1,
+      "words": 68
+    },
+    {
+      "slug": "website-hosting-performance-seo",
+      "path": "/images/blogs/domain-hosting/Neon Web Hosting Performance Dashboard-5.png",
+      "exists": true,
+      "bytes": 1655272,
+      "readingTime": 1,
+      "words": 67
+    },
+    {
+      "slug": "professional-business-email-setup",
+      "path": "/images/blogs/domain-hosting/Modern Email Workspace Illustration-6.png",
+      "exists": true,
+      "bytes": 1730124,
+      "readingTime": 1,
+      "words": 80
+    },
+    {
+      "slug": "website-lead-generation-strategies",
+      "path": "/images/blogs/lead-generation/Digital Marketing Funnel Growth Illustration-1.png",
+      "exists": true,
+      "bytes": 1836967,
+      "readingTime": 1,
+      "words": 88
+    },
+    {
+      "slug": "generate-business-leads-with-seo",
+      "path": "/images/blogs/lead-generation/SEO Growth Analytics Dashboard-2.png",
+      "exists": true,
+      "bytes": 1617035,
+      "readingTime": 1,
+      "words": 75
+    },
+    {
+      "slug": "landing-pages-for-lead-generation",
+      "path": "/images/blogs/lead-generation/Modern Landing Page Analytics Workspace-3.png",
+      "exists": true,
+      "bytes": 1695442,
+      "readingTime": 1,
+      "words": 67
+    },
+    {
+      "slug": "generate-leads-through-whatsapp",
+      "path": "/images/blogs/lead-generation/WhatsApp Marketing Workflow Growth-4.png",
+      "exists": true,
+      "bytes": 1581047,
+      "readingTime": 1,
+      "words": 61
+    },
+    {
+      "slug": "local-seo-for-business",
+      "path": "/images/blogs/lead-generation/Local Business Visibility Dashboard-5.png",
+      "exists": true,
+      "bytes": 1899621,
+      "readingTime": 1,
+      "words": 72
+    },
+    {
+      "slug": "increase-website-enquiries",
+      "path": "/images/blogs/lead-generation/Modern Digital Enquiry Dashboard-6.png",
+      "exists": true,
+      "bytes": 1665286,
+      "readingTime": 1,
+      "words": 98
+    }
+  ],
+  "missingRelated": [],
+  "routes": [
+    "/",
+    "/work",
+    "/about",
+    "/contact",
+    "/privacy",
+    "/terms",
+    "/work/mastercall-call-tracking-lead-management",
+    "/work/spaadvisor-wellness-discovery",
+    "/work/workspa-spa-recruitment",
+    "/work/disha-employee-attendance-crm",
+    "/work/internal-business-chat-application",
+    "/work/pixinit-ssd-testing-utility",
+    "/work/bimal-global-corporate-website",
+    "/work/royal-oaks-spa-thane-website",
+    "/work/manchester-spa-dubai-website",
+    "/work/royal-bliss-spa-dubai-website",
+    "/blogs",
+    "/blogs/category/ai-automation",
+    "/blogs/category/website-design-development",
+    "/blogs/category/mobile-app-development",
+    "/blogs/category/domain-hosting",
+    "/blogs/category/website-lead-generation",
+    "/blogs/ai-automation-for-small-business",
+    "/blogs/whatsapp-ai-automation-for-business",
+    "/blogs/ai-chatbots-for-lead-generation",
+    "/blogs/automate-repetitive-business-tasks",
+    "/blogs/ai-powered-crm-vs-traditional-crm",
+    "/blogs/reduce-business-costs-with-ai",
+    "/blogs/why-small-business-needs-a-website",
+    "/blogs/website-development-cost-in-india",
+    "/blogs/custom-website-vs-wordpress",
+    "/blogs/website-design-builds-customer-trust",
+    "/blogs/mobile-friendly-website-importance",
+    "/blogs/website-design-mistakes",
+    "/blogs/why-business-needs-mobile-app",
+    "/blogs/android-vs-ios-app-development",
+    "/blogs/mobile-app-development-cost-in-india",
+    "/blogs/native-vs-cross-platform-app-development",
+    "/blogs/mobile-app-customer-engagement",
+    "/blogs/mobile-app-development-guide",
+    "/blogs/what-is-a-domain-name",
+    "/blogs/choose-business-domain-name",
+    "/blogs/shared-hosting-vs-vps-vs-cloud",
+    "/blogs/ssl-certificates-for-business-websites",
+    "/blogs/website-hosting-performance-seo",
+    "/blogs/professional-business-email-setup",
+    "/blogs/website-lead-generation-strategies",
+    "/blogs/generate-business-leads-with-seo",
+    "/blogs/landing-pages-for-lead-generation",
+    "/blogs/generate-leads-through-whatsapp",
+    "/blogs/local-seo-for-business",
+    "/blogs/increase-website-enquiries"
+  ],
+  "themes": [
+    "midnight-tech",
+    "clean-corporate",
+    "emerald-studio",
+    "slate-violet",
+    "warm-editorial"
+  ]
+}

@@ -217,7 +217,7 @@ export function ContactForm({
             {...register('name')}
           />
           {errors.name && (
-            <p id={`${idPrefix}-name-error`} className="text-xs text-red-400">
+            <p id={`${idPrefix}-name-error`} className="text-xs text-[var(--danger)]">
               {errors.name.message}
             </p>
           )}
@@ -237,7 +237,7 @@ export function ContactForm({
             {...register('email')}
           />
           {errors.email && (
-            <p id={`${idPrefix}-email-error`} className="text-xs text-red-400">
+            <p id={`${idPrefix}-email-error`} className="text-xs text-[var(--danger)]">
               {errors.email.message}
             </p>
           )}
@@ -257,7 +257,7 @@ export function ContactForm({
             {...register('phone')}
           />
           {errors.phone && (
-            <p id={`${idPrefix}-phone-error`} className="text-xs text-red-400">
+            <p id={`${idPrefix}-phone-error`} className="text-xs text-[var(--danger)]">
               {errors.phone.message}
             </p>
           )}
@@ -321,7 +321,7 @@ export function ContactForm({
           )}
         />
         {errors.service && (
-          <p id={`${idPrefix}-service-error`} className="text-xs text-red-400">
+          <p id={`${idPrefix}-service-error`} className="text-xs text-[var(--danger)]">
             {errors.service.message}
           </p>
         )}
@@ -341,7 +341,7 @@ export function ContactForm({
           {...register('message')}
         />
         {errors.message && (
-          <p id={`${idPrefix}-message-error`} className="text-xs text-red-400">
+          <p id={`${idPrefix}-message-error`} className="text-xs text-[var(--danger)]">
             {errors.message.message}
           </p>
         )}
@@ -380,11 +380,11 @@ export function ContactForm({
           </Label>
         </div>
         {errors.consent && (
-          <p id={`${idPrefix}-consent-error`} className="text-xs text-red-400">
+          <p id={`${idPrefix}-consent-error`} className="text-xs text-[var(--danger)]">
             {errors.consent.message}
           </p>
         )}
-        <p className="text-xs leading-relaxed text-[var(--muted)]/85">
+        <p className="text-xs leading-relaxed text-[var(--muted)]">
           {retentionSummary}
         </p>
       </div>

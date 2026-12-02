@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { ArrowLeft, ExternalLink, Github, Lock } from 'lucide-react';
 import { Button } from '@/src/components/ui/button';
 import { MediaFrame } from '@/src/components/MediaFrame';
+import { servicesData } from '@/src/data/services';
 import type { ProjectItem } from '@/src/types';
 
 interface ProjectCaseStudyProps {
@@ -9,6 +10,8 @@ interface ProjectCaseStudyProps {
 }
 
 export function ProjectCaseStudy({ project }: ProjectCaseStudyProps) {
+  const serviceId = { websites: 'business-websites', 'full-stack': 'full-stack-apps', mobile: 'mobile-apps', 'ui-ux': 'ui-ux-design' }[project.category];
+  const service = servicesData.find((item) => item.id === serviceId)!;
   return (
     <article className="space-y-12">
       <header className="space-y-6 border-b border-[var(--border)] pb-10">
@@ -72,7 +75,7 @@ export function ProjectCaseStudy({ project }: ProjectCaseStudyProps) {
             </Button>
           )}
           <Button asChild variant="secondary">
-            <Link to={`/contact?service=${encodeURIComponent(project.categoryLabel)}`}>
+            <Link to={`/contact?service=${encodeURIComponent(service.ctaServiceParam)}`}>
               Discuss a similar build
             </Link>
           </Button>

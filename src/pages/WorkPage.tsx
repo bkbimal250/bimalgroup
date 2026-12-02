@@ -71,7 +71,7 @@ export function WorkPage() {
             headingAs="h1"
             eyebrow="Portfolio"
             title="Selected projects & case studies"
-            description="Browse work across business websites, full-stack web applications, mobile apps, and UI/UX systems. Template entries are clearly labeled for replacement with verified project assets."
+            description="Browse work across business websites, full-stack web applications, mobile apps, and UI/UX systems. Explore each case study for its scope, technology, and delivery approach."
           />
 
           <ProjectFilter

@@ -3,8 +3,7 @@ export interface PartnerItem {
   companyName: string;
   logoPath?: string;
   logoAlt: string;
+  invertLogoOnDark?: boolean;
   website?: string;
-  relationshipType: string;
-  description: string;
-  isPlaceholder?: boolean;
+  relationshipType?: string;
 }

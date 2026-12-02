@@ -9,3 +9,4 @@ export * from './testimonial';
 export * from './faq';
 export * from './seo';
 export * from './enquiry';
+export * from './blog';

@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu } from 'lucide-react';
 import { Button } from '@/src/components/ui/button';
+import { BrandLogo } from '@/src/components/BrandLogo';
 import {
   Dialog,
   DialogContent,
@@ -27,15 +28,19 @@ export function MobileNav({ brandName, links, primaryCta }: MobileNavProps) {
       <DialogTrigger asChild>
         <button
           type="button"
-          className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-[var(--border)] bg-[var(--surface)] text-[var(--text)] md:hidden cursor-pointer"
+          className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-[var(--border)] bg-[var(--surface)] text-[var(--text)] lg:hidden cursor-pointer"
           aria-label="Open navigation menu"
         >
           <Menu className="h-5 w-5" aria-hidden="true" />
         </button>
       </DialogTrigger>
       <DialogContent>
-        <DialogTitle className="text-base font-bold tracking-tight text-[var(--text)]">
-          {brandName}
+        <DialogTitle>
+          <BrandLogo
+            variant="symbol"
+            label={brandName}
+            className="w-10"
+          />
         </DialogTitle>
         <DialogDescription className="sr-only">
           Primary mobile navigation links
@@ -50,6 +55,7 @@ export function MobileNav({ brandName, links, primaryCta }: MobileNavProps) {
               <Link
                 key={item.href}
                 to={item.href}
+                aria-current={isActive ? 'page' : undefined}
                 onClick={() => setOpen(false)}
                 className={cn(
                   'rounded-lg px-3 py-3 text-base font-medium transition-colors',

@@ -118,21 +118,7 @@ export function AboutPage() {
           </div>
         </section>
 
-        {/* Partnerships */}
-        {partnersData.length > 0 && (
-          <section className="space-y-8 border-t border-[var(--border)] pt-14">
-            <SectionHeading
-              eyebrow="Partnerships"
-              title="Partner network"
-              description="Verified partner relationships configured in src/data/partners.ts."
-            />
-            <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-              {partnersData.map((partner) => (
-                <PartnerLogo key={partner.id} partner={partner} />
-              ))}
-            </div>
-          </section>
-        )}
+        <PartnerLogo partners={partnersData} />
 
         {/* FAQs */}
         <section className="space-y-8 border-t border-[var(--border)] pt-14">

@@ -1,0 +1,25 @@
+{
+  "note": "Local Chromium, 375px viewport, unthrottled. Not field Core Web Vitals; INP not measured.",
+  "rows": [
+    {
+      "route": "/",
+      "lcp": 540,
+      "cls": 0.00001023114186851211
+    },
+    {
+      "route": "/blogs",
+      "lcp": 332,
+      "cls": 0
+    },
+    {
+      "route": "/blogs/ai-automation-for-small-business",
+      "lcp": 136,
+      "cls": 0
+    },
+    {
+      "route": "/contact",
+      "lcp": 120,
+      "cls": 0
+    }
+  ]
+}

@@ -12,7 +12,7 @@ export const siteConfig: SiteConfig = {
   description:
     'Bimal Global designs, builds, and maintains business and lead management websites, custom CRMs and dashboards, technical SEO, WhatsApp AI automation, custom chatbots, mobile apps, and cloud infrastructure.',
   locationLabel: 'India-based software & automation studio (IST)',
-  primaryEmail: 'bimalglobal@gmail.com',
+  primaryEmail: 'contact@bimalglobal.com',
   primaryPhone: '+91 90825 20952',
   primaryPhoneHref: 'tel:+919082520952',
   responseSla: 'Direct call, WhatsApp, or email response within 1 business day (IST).',
@@ -113,8 +113,8 @@ export const siteConfig: SiteConfig = {
     {
       id: 'email',
       label: 'Studio Email',
-      value: 'bimalglobal@gmail.com',
-      href: 'mailto:bimalglobal@gmail.com',
+      value: 'contact@bimalglobal.com',
+      href: 'mailto:contact@bimalglobal.com',
       description: 'For new project briefs, technical scoping, and partnership enquiries.',
     },
     {

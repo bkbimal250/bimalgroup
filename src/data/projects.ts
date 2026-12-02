@@ -346,34 +346,72 @@ export const projectsData: ProjectItem[] = [
 },
 
 
-  {
-    id: "proj-internal-chat",
-    slug: "internal-business-chat-application",
-    title: "Internal Chat – Business Messaging Application",
-    category: "full-stack",
-    categoryLabel: "Full-Stack Applications",
-    year: "2026", // TODO: Confirm year
-    clientType: "Internal Team Communication",
-    shortSummary:
-      "An internal chat application project focused on communication between team members.",
-    businessProblem:
-      "Teams need a dedicated space for work-related conversations and coordination.",
-    solution:
-      "Developed an internal messaging application. Confirm the deployed architecture and supported chat features from the repository before publishing detailed claims.",
-    role: "Application development; confirm exact responsibilities",
-    stack: [], // TODO: Verify from GitHub repository
-    features: [
-      "Internal team messaging workflow",
-      "Business-focused communication interface",
-    ],
-    screenshots: [],
-    // GitHub: https://github.com/bkbimal250/internal_chat_app
-    isPrivate: true,
-    privateNote:
-      "Internal application; repository provided, public deployment not confirmed.",
-    featured: true,
-    isPlaceholder: false,
-  },
+{
+  id: "proj-chat-application",
+  slug: "internal-business-chat-application",
+  title: "MiChat – Internal Business Messaging",
+  category: "full-stack",
+  categoryLabel: "Full-Stack Applications",
+  year: "2026", // Verify this is the launch/completion year, not just the documentation year.
+  clientType: "Internal Team Communication",
+  shortSummary:
+    "An internal collaboration platform for employee messaging, media sharing, presence, and calls.",
+  businessProblem:
+    "Teams need a dedicated space for work-related conversations and coordination.",
+  solution:
+    "Built an internal messaging platform with web and Flutter clients, a Fastify API, PostgreSQL persistence, and authenticated WebSocket-based realtime updates.",
+  role: "Application development; specific responsibilities not documented",
+  stack: [
+    "Node.js",
+    "Fastify",
+    "Drizzle ORM",
+    "PostgreSQL",
+    "React",
+    "Vite",
+    "TanStack Query",
+    "Zustand",
+    "Flutter",
+    "Riverpod",
+    "Drift",
+    "WebSockets",
+    "JWT",
+    "Docker Compose",
+    "Nginx",
+    "GitHub Actions",
+    "GHCR",
+    "S3-compatible object storage",
+  ],
+  features: [
+    "Direct and group messaging",
+    "Media sharing with presigned uploads",
+    "Presence, typing indicators, and message receipts",
+    "Phone OTP and password-based authentication",
+    "Session and device management",
+    "Push notification integration",
+    "Audio-call integration",
+    "Web and Android/iOS clients",
+  ],
+  screenshots: [
+    {
+      src: "/images/projects/internal-chat-dashboard.png",
+      alt: "MiChat dashboard and messaging interface",
+      caption: "Messaging Dashboard",
+    },
+    {
+      src: "/images/projects/internal-chat-features.png",
+      alt: "MiChat messaging and collaboration features",
+      caption: "Collaboration Features",
+    },
+  ],
+  // GitHub: https://github.com/bkbimal250/internal_chat_app
+  isPrivate: true,
+  privateNote:
+    "An internal employee collaboration platform; a public deployment is not confirmed.",
+  featured: true,
+  isPlaceholder: false,
+},
+
+
   {
     id: "proj-pixinit",
     slug: "pixinit-ssd-testing-utility",
@@ -396,38 +434,23 @@ export const projectsData: ProjectItem[] = [
       "Random read and write benchmark workflows",
       "Benchmark results presentation",
     ],
-    screenshots: [],
+    screenshots: [
+      {
+        src: "/images/projects/pixinit-dashboard.png",
+        alt: "PIXINIT SSD testing utility dashboard",
+        caption: "SSD Testing Dashboard",
+      },
+      {
+        src: "/images/projects/pixinit-benchmark-results.png",
+        alt: "PIXINIT benchmark results display",
+        caption: "Benchmark Results",
+      }
+    ],
     // GitHub: https://github.com/bkbimal250/ssdtestingapp/blob/main/README.md
     featured: true,
     isPlaceholder: false,
   },
-  {
-    id: "proj-bimalglobal",
-    slug: "bimal-global-corporate-website",
-    title: "Bimal Global – Corporate Website",
-    category: "websites",
-    categoryLabel: "Websites",
-    year: "2026", // TODO: Confirm launch year
-    clientType: "Own Business Website",
-    shortSummary:
-      "The official Bimal Global website showcasing web development, digital services and business enquiry channels.",
-    businessProblem:
-      "A growing digital services business needs a clear online presence that explains its offerings and captures enquiries.",
-    solution:
-      "Created a responsive business website with service information and contact enquiry functionality.",
-    role: "Website development and maintenance",
-    stack: ["React", "Vite", "TypeScript"], // Based on the existing project described in this conversation
-    features: [
-      "Business service presentation",
-      "Responsive website experience",
-      "Contact enquiry form",
-      "Deployment on Vercel",
-    ],
-    screenshots: [],
-    liveUrl: "https://bimalglobal.com/",
-    featured: false,
-    isPlaceholder: false,
-  },
+
   {
     id: "proj-royal-oaks-thane",
     slug: "royal-oaks-spa-thane-website",
@@ -443,13 +466,35 @@ export const projectsData: ProjectItem[] = [
     solution:
       "Delivered a dedicated spa web presence. Verify the live page content and current features before adding detailed claims.",
     role: "Website development; confirm project scope",
-    stack: [], // TODO: Confirm
+    stack: [
+      "React","next.js","TypeScript","Tailwind CSS","Vite"
+    ], // TODO: Confirm
     features: [
       "Dedicated spa business website",
       "Brand and service presentation",
       "Customer contact journey",
+      "Enquiry and booking calls to action",
+      "Responsive design for desktop and mobile",
+      "SEO-friendly structure and metadata",
+      "Performance optimization for fast loading",
     ],
-    screenshots: [],
+    screenshots: [
+      {
+        src: "/images/projects/royal-oaks-thane-website.png",
+        alt: "Royal Oaks Spa Thane business website",
+        caption: "Business Website",
+      },
+      {
+        src: "/images/projects/royal-oaks-thane-services.png",
+        alt: "Royal Oaks Spa Thane services and offerings",
+        caption: "Services & Offerings",
+      },
+      {
+        src: "/images/projects/royal-oaks-thane-contact.png",
+        alt: "Royal Oaks Spa Thane contact and enquiry interface",
+        caption: "Contact & Enquiry",
+      }
+    ],
     liveUrl: "https://royaloakspathane.com/",
     // Alternate domain supplied by owner: https://royaloakspathane.in/
     featured: false,
@@ -470,41 +515,146 @@ export const projectsData: ProjectItem[] = [
     solution:
       "Developed a spa-focused marketing website with business information and enquiry-oriented calls to action.",
     role: "Website development; confirm project scope",
-    stack: [], // TODO: Confirm
+    stack: [
+      "React",
+      "next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Vite"
+    ], // TODO: Confirm
     features: [
       "Spa service presentation",
       "Business information and contact pathways",
       "Customer enquiry or booking calls to action",
     ],
-    screenshots: [],
+    screenshots: [
+      {
+        src: "/images/projects/manchester-spa-dubai-website.png",
+        alt: "Manchester Spa Dubai business website", 
+        caption: "Business Website",
+      },
+      {
+        src: "/images/projects/manchester-spa-dubai-services.png",
+        alt: "Manchester Spa Dubai services and offerings",
+        caption: "Services & Offerings",
+      }
+     
+    ],
     liveUrl: "https://www.manchesterspadubai.com/",
     featured: false,
     isPlaceholder: false,
   },
+
+
   {
-    id: "proj-royal-bliss-dubai",
-    slug: "royal-bliss-spa-dubai-website",
-    title: "Royal Bliss Spa Dubai – Wellness Landing Page",
-    category: "websites",
-    categoryLabel: "Websites",
-    year: "2026", // TODO: Confirm launch year
-    clientType: "Spa Business – Dubai, UAE",
-    shortSummary:
-      "A Dubai-focused spa landing page presenting wellness services and customer booking or contact options.",
-    businessProblem:
-      "A local wellness business needs a clear digital page for prospective customers searching for spa services in Dubai.",
-    solution:
-      "Created a focused spa service page with treatment information and customer enquiry pathways.",
-    role: "Website development; confirm project scope",
-    stack: [], // TODO: Confirm
-    features: [
-      "Spa and wellness service content",
-      "Location-oriented service landing page",
-      "Customer contact and booking calls to action",
-    ],
-    screenshots: [],
-    liveUrl: "https://royalblissspa.com/spa-in-dubai/",
-    featured: false,
-    isPlaceholder: false,
-  },
+  id: "proj-mastercall-android-app",
+  slug: "mastercall-android-app",
+  title: "MasterCall – Android App",
+  category: "mobile",
+  categoryLabel: "Mobile Apps",
+  year: "2026",
+  clientType: "Business Operations – Android",
+  shortSummary:
+    "An Android app for branch managers to securely register devices, collect and sync call logs, and monitor device health.",
+  businessProblem:
+    "Branch teams need a dependable way to capture call activity and keep device status and call records synchronized with a central backend.",
+  solution:
+    "Built an Android application with manager authentication, secure device registration, local call-log storage, background synchronization, device health reporting, and push notifications.",
+  role: "Android application development",
+  stack: [
+    "Kotlin",
+    "Jetpack Compose",
+    "Android SDK",
+    "Room",
+    "Retrofit",
+    "OkHttp",
+    "WorkManager",
+    "Hilt",
+    "Firebase Cloud Messaging",
+    "Firebase Crashlytics",
+    "AndroidX Security Crypto"
+  ],
+  features: [
+    "Password and OTP authentication with role validation",
+    "Secure device registration and credential storage",
+    "Local call-log storage with non-destructive database migration",
+    "Background call-log sync with batching, retry tracking, and manual recovery",
+    "Device heartbeat reporting for battery, storage, and app version",
+    "Push notifications, including sync-related alerts"
+  ],
+  screenshots: [
+    {
+      src: "/images/projects/mastercall-android-app.png",
+      alt: "MasterCall Android app interface",
+      caption: "App Interface"
+    },
+    {
+      src: "/images/projects/mastercall-android-app-sync.png",
+      alt: "MasterCall Android app synchronization interface",
+      caption: "Sync Interface"
+    },
+    {
+      src: "/images/projects/mastercall-android-app-device-health.png",
+      alt: "MasterCall Android app device health interface",
+      caption: "Device Health Interface"
+    }
+  ],
+  liveUrl: "https://mastercall.in/download",
+  featured: false,
+  isPlaceholder: false
+},
+
+{
+  "id": "proj-business-chat-application",
+  "slug": "business-chat-application",
+  "title": "Business Chat Application",
+  "category": "mobile",
+  "categoryLabel": "Mobile Apps",
+  "year": "2026",
+  "clientType": "Internal Team Communication",
+  "shortSummary": "A mobile application for real-time team messaging, media sharing, and workplace coordination.",
+  "businessProblem": "Employees need a secure, dedicated platform for work-related conversations and team coordination.",
+  "solution": "Developed a cross-platform mobile application with Flutter and integrated it with a Fastify backend, PostgreSQL database, WebSockets, and media upload services for real-time communication.",
+  "role": "Mobile application development and backend integration",
+  "stack": [
+    "Flutter",
+    "Dart",
+    "Fastify",
+    "PostgreSQL",
+    "WebSockets",
+    "JWT",
+    "Riverpod",
+    "Drift",
+    "Push Notifications"
+  ],
+  "features": [
+    "Direct and group messaging",
+    "Media sharing with presigned uploads",
+    "Presence, typing indicators, and read receipts",
+    "Phone OTP and password-based authentication",
+    "Session and device management",
+    "Push notifications",
+    "Audio-call integration"
+  ],
+  "screenshots": [
+    {
+      "src": "/images/projects/business-chat-application.png",
+      "alt": "Business Chat Application messaging dashboard",
+      "caption": "Messaging Dashboard"
+    },
+    {
+      "src": "/images/projects/business-chat-application-features.png",
+      "alt": "Business Chat Application collaboration features",
+      "caption": "Collaboration Features"
+    }
+  ],
+  "isPrivate": true,
+  "privateNote": "Internal employee collaboration platform. Source code and public deployment are currently restricted.",
+  "featured": false,
+  "isPlaceholder": false
+}
+
 ];
+
+
+

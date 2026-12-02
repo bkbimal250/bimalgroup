@@ -15,7 +15,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
       <div className="space-y-4">
         <Link
           to={`/work/${project.slug}`}
-          className="block focus:outline-none"
+          className="block focus-visible:rounded-xl"
           aria-label={`Read case study: ${project.title}`}
         >
           <MediaFrame

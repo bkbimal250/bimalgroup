@@ -1,0 +1,10 @@
+import { existsSync, statSync, writeFileSync, readFileSync } from 'node:fs';
+import { blogsData, blogCategories } from '../src/data/blogs';
+import { projectsData } from '../src/data/projects';
+import { themes } from '../src/data/themes';
+const covers = blogsData.map(blog => ({slug:blog.slug,path:blog.coverImage,exists:!!blog.coverImage && existsSync(`public${blog.coverImage}`), bytes:blog.coverImage && existsSync(`public${blog.coverImage}`) ? statSync(`public${blog.coverImage}`).size : 0,readingTime:blog.readingTime,words:blog.content.flatMap(b=> b.type==='list'?b.items:[b.text]).join(' ').split(/\s+/).length}));
+const sitemap=readFileSync('dist/sitemap.xml','utf8');
+const routes=[...sitemap.matchAll(/<loc>https:\/\/bimalglobal.com([^<]*)<\/loc>/g)].map(m=>m[1]);
+const report={counts:{blogs:blogsData.length,categories:blogCategories.length,projects:projectsData.length,routes:routes.length},covers,missingRelated:blogsData.flatMap(b=>b.relatedBlogSlugs.filter(s=>!blogsData.some(x=>x.slug===s))),routes,themes:themes.map(t=>t.id)};
+writeFileSync('docs/audit/data-audit.json',JSON.stringify(report,null,2));
+console.log(JSON.stringify({counts:report.counts,missing: covers.filter(c=>!c.exists),totalCoverMB:covers.reduce((n,c)=>n+c.bytes,0)/1e6,missingRelated:report.missingRelated},null,2));

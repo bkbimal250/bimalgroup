@@ -16,17 +16,18 @@ function isValidThemeId(value: string | null): value is ThemeId {
 }
 
 export function ThemeProvider({ children }: { children: React.ReactNode }) {
-  const [themeId, setThemeIdState] = useState<ThemeId>(() => {
-    if (typeof window === 'undefined') return DEFAULT_THEME_ID;
+  const [themeId, setThemeIdState] = useState<ThemeId>(DEFAULT_THEME_ID);
+  const [restored, setRestored] = useState(false);
+  useEffect(() => {
     try {
       const stored = window.localStorage.getItem(THEME_STORAGE_KEY);
-      return isValidThemeId(stored) ? stored : DEFAULT_THEME_ID;
-    } catch {
-      return DEFAULT_THEME_ID;
-    }
-  });
+      if (isValidThemeId(stored)) setThemeIdState(stored);
+    } catch { /* Use the default when storage is unavailable. */ }
+    setRestored(true);
+  }, []);
 
   useEffect(() => {
+    if (!restored) return;
     const active = themeMap[themeId] ?? themeMap[DEFAULT_THEME_ID];
     const root = document.documentElement;
     root.setAttribute('data-theme', active.id);
@@ -35,12 +36,18 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
     } else {
       root.classList.remove('dark');
     }
+    const themeColor = document.querySelector<HTMLMetaElement>(
+      'meta[name="theme-color"]',
+    );
+    if (themeColor) {
+      themeColor.content = active.tokens.bg;
+    }
     try {
       window.localStorage.setItem(THEME_STORAGE_KEY, active.id);
     } catch {
       // Storage may be unavailable in restricted contexts
     }
-  }, [themeId]);
+  }, [themeId, restored]);
 
   const value = useMemo<ThemeContextValue>(
     () => ({

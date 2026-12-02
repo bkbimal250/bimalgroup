@@ -4,6 +4,7 @@ export const navigationConfig: NavigationConfig = {
   mainNav: [
     { label: 'Home', href: '/' },
     { label: 'Work', href: '/work' },
+    { label: 'Blogs', href: '/blogs' },
     { label: 'About', href: '/about' },
     { label: 'Contact', href: '/contact' },
   ],
@@ -17,6 +18,7 @@ export const navigationConfig: NavigationConfig = {
       links: [
         { label: 'Home', href: '/' },
         { label: 'Work', href: '/work' },
+        { label: 'Blogs & Insights', href: '/blogs' },
         { label: 'About', href: '/about' },
         { label: 'Contact', href: '/contact' },
       ],

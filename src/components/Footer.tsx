@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ThemeSwitcher } from '@/src/components/ThemeSwitcher';
+import { BrandLogo } from '@/src/components/BrandLogo';
 import type { FooterColumn, NavLinkItem } from '@/src/types';
 
 interface FooterProps {
@@ -29,14 +29,15 @@ export function Footer({
 
   return (
     <footer className="border-t border-[var(--border)] bg-[var(--surface)]/50">
-      <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-6xl px-4 pt-14 pb-24 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12">
           <div className="space-y-4 md:col-span-5">
             <Link
               to="/"
-              className="inline-block text-lg font-bold tracking-tight text-[var(--text)]"
+              className="inline-block"
+              aria-label={brandName}
             >
-              {brandName}
+              <BrandLogo label={brandName} className="w-[134px]" />
             </Link>
             <p className="max-w-sm text-sm leading-relaxed text-[var(--muted)]">
               {description}
@@ -85,10 +86,6 @@ export function Footer({
               </div>
             ))}
           </div>
-        </div>
-
-        <div className="mt-12 border-t border-[var(--border)] pt-8">
-          <ThemeSwitcher variant="inline" />
         </div>
 
         <div className="mt-8 flex flex-col gap-4 border-t border-[var(--border)] pt-8 text-xs text-[var(--muted)] sm:flex-row sm:items-center sm:justify-between">
